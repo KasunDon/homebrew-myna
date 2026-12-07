@@ -1,6 +1,6 @@
 cask "myna" do
-  version "0.1.170084"
-  sha256 arm:   "d7e7c516bf2738e25401b93dda8cdd22f434b6ce7596bec7ba4c2224190bf4ce",
+  version "0.1.172983"
+  sha256 arm:   "99767d311162c076418795278f729708f4fe5f52a70880b0b3d74bb9c3f8fbdb",
          intel: "0000000000000000000000000000000000000000000000000000000000000000"
 
   # The download API serves a versioned 302 to a short-lived presigned artifact URL; Homebrew follows it.
